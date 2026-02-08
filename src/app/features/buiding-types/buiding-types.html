@@ -1,24 +1,14 @@
 <div class="interpolation-example">
   <h1>Data Binding - Interpolation Example</h1>
   
-  <section class="example-section">
-    <h2>1. Simple String Interpolation</h2>
-   <p>my name is: {{myname}}</p>
-   <p>my age is: {{myAge}}</p>
-   <p>{{myFuntion()}}</p>
-
-    <div className="mydiv">
-
-    <input type="text" [disabled]="isDisabled()" style="border: 2px solid red;" placeholder="text">
-
-    <input type="text" [(ngModel)] = "username" style="border: 2px solid green;" placeholder="text">
-    <p>{{username}}</p>
+ 
 
 
-    <p>welcome, {{username}}</p>
-  </div>  
-  </section>
-
+   <section class="example-section" *ngFor="let book of books; let i = index">
+      <p>{{i+1}}: {{book.title}}</p>
+      <span>{{book.available ? 'available': 'not available'}}</span>
+  </section> 
+ 
 
 
  
