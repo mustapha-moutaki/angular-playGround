@@ -11,19 +11,18 @@ import { FormsModule, NgModel } from '@angular/forms';
 })
 export class BuidingTypes {
 
-  input="";
- isEmpty(): boolean{
-  if(this.input.length === 0){
-    return true
+ 
+  
+  username = '';
+  isEmpty ():boolean{
+    if(this.username.length == 0){
+      return true;
+    }
+    return false;
   }
-  return false;
- }
 
-isitEmpty():string {
-  if(this.input === ""){
-    return "is empty"
+   sayHello():void {
+     alert(`hello ${this.username}`);
   }
-  return "is not empty"
-}
 
 } 

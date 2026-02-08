@@ -1,11 +1,12 @@
 <div class="interpolation-example">
-  <h1>Data Binding - property Example</h1>
+  <h1>Data Binding - event Example</h1>
   
  
 
 
    <section class="example-section">
-        <input type="text" style="color: black ; border: 2px solid red; height:30px ;" [placeholder]="isitEmpty()" [disabled]="isEmpty()">
+    <input type="text" placeholder="enter ur name" [(ngModel)]="username">
+      <button (click)="sayHello()" [disabled]="isEmpty()">click here</button>
   </section> 
 
 
