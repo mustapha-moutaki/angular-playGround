@@ -11,11 +11,19 @@ import { FormsModule, NgModel } from '@angular/forms';
 })
 export class BuidingTypes {
 
-   books = [
-  { title: 'Clean Code', available: true },
-  { title: 'Angular Guide', available: false }
-];
+  input="";
+ isEmpty(): boolean{
+  if(this.input.length === 0){
+    return true
+  }
+  return false;
+ }
 
-
+isitEmpty():string {
+  if(this.input === ""){
+    return "is empty"
+  }
+  return "is not empty"
+}
 
 } 

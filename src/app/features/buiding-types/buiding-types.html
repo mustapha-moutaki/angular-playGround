@@ -1,12 +1,11 @@
 <div class="interpolation-example">
-  <h1>Data Binding - Interpolation Example</h1>
+  <h1>Data Binding - property Example</h1>
   
  
 
 
-   <section class="example-section" *ngFor="let book of books; let i = index">
-      <p>{{i+1}}: {{book.title}}</p>
-      <span>{{book.available ? 'available': 'not available'}}</span>
+   <section class="example-section">
+        <input type="text" style="color: black ; border: 2px solid red; height:30px ;" [placeholder]="isitEmpty()" [disabled]="isEmpty()">
   </section> 
 
 
